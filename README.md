@@ -186,3 +186,4 @@ When answering questions about Clerk + Next.js integration, your response **MUST
 > ```
 
 ---
+Contributed by: Naman
